@@ -1,5 +1,3 @@
-# Introduction
-
 Screencast Capture always record videos using H624. To play videos generated with Screencast Capture, you will need to have the H624 codec installed. However, most likely you should already have one installed in your system and the videos should play directly on your favorite media player (including Windows Media Player) without requiring any extra steps. However, there may be the case where your player may refuse to play the video. In this case, you may either be missing the correct codec or your playing is not locating the appropriate codec correctly. 
 
 If you feel the problem may lie within your player, download and use an alternate player such as [Media Player Classic](http://mpc-hc.sourceforge.net/) or [VLC](http://www.videolan.org/vlc/index.html). Otherwise, a good way to ensure you have all proper codecs is to install [ffdshow](http://en.wikipedia.org/wiki/Ffdshow), a free media encoder/decoder for Windows which is able to play most existent video formats with ease.
@@ -16,7 +14,7 @@ ffdshow is currently being under development under the [ffdshow-tryouts project]
 
 ### I have installed ffdshow but still can't play the videos 
 
-If you find yourself in this situation, chances are you are using Windows 7 32-bit. If the videos refuse to play even after installing ffdshow, it may be necessary to use [http://www.codecguide.com/windows7_preferred_filter_tweaker.htm Win7DSFilterTweaker] to enforce select ffdshow as the default decoding mechanism. To achieve this, download and execute Filter Tweaker. It is a standalone executable and does not needs to be installed. 
+If you find yourself in this situation, chances are you are using Windows 7 32-bit. If the videos refuse to play even after installing ffdshow, it may be necessary to use [Win7DSFilterTweaker](http://www.codecguide.com/windows7_preferred_filter_tweaker.htm) to enforce select ffdshow as the default decoding mechanism. To achieve this, download and execute Filter Tweaker. It is a standalone executable and does not needs to be installed. 
 
 ![](https://raw.githubusercontent.com/cesarsouza/screencast-capture/gh-pages/images/codecs/tweaker.png)
 ![](https://raw.githubusercontent.com/cesarsouza/screencast-capture/gh-pages/images/codecs/tweaker-mf.png)
